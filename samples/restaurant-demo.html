@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bait Al Mandi — Demo</title>
+<style>
+  :root{--ink:#1c1917;--muted:#78716c;--paper:#faf7f2;--brand:#b45309;--brand2:#92400e;--card:#fff}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--ink);background:var(--paper);line-height:1.55}
+  .wrap{max-width:960px;margin:0 auto;padding:0 20px}
+  header{padding:18px 0;display:flex;justify-content:space-between;align-items:center}
+  .logo{font-weight:800;letter-spacing:-.02em;font-size:20px}
+  .logo span{color:var(--brand)}
+  .cta{display:inline-block;background:var(--brand);color:#fff;text-decoration:none;padding:11px 18px;border-radius:999px;font-weight:600;font-size:14px}
+  .hero{padding:56px 0 40px;display:grid;gap:32px;grid-template-columns:1.1fr .9fr;align-items:center}
+  .hero h1{font-size:clamp(34px,6vw,56px);line-height:1.05;letter-spacing:-.03em;margin:0 0 16px}
+  .hero p{color:var(--muted);font-size:18px;margin:0 0 26px;max-width:46ch}
+  .btns{display:flex;gap:12px;flex-wrap:wrap}
+  .btn2{display:inline-block;border:1px solid #e7e0d6;background:#fff;color:var(--ink);text-decoration:none;padding:11px 18px;border-radius:999px;font-weight:600;font-size:14px}
+  .plate{aspect-ratio:4/5;border-radius:24px;background:linear-gradient(150deg,#f3d9b8,#e7b97f 45%,#c98a4b);display:flex;align-items:flex-end;padding:22px;color:#3b2410;font-weight:700;box-shadow:0 24px 50px -24px rgba(80,50,10,.5)}
+  .plate small{display:block;font-weight:500;opacity:.8}
+  section{padding:44px 0}
+  h2{font-size:26px;letter-spacing:-.02em;margin:0 0 20px}
+  .grid{display:grid;gap:16px;grid-template-columns:repeat(3,1fr)}
+  .card{background:var(--card);border:1px solid #eee6da;border-radius:16px;padding:20px}
+  .card h3{margin:0 0 6px;font-size:17px}
+  .card p{margin:0;color:var(--muted);font-size:14px}
+  .row{display:grid;gap:16px;grid-template-columns:1fr 1fr}
+  .info{background:var(--card);border:1px solid #eee6da;border-radius:16px;padding:22px}
+  .info b{display:block;margin-bottom:6px}
+  .info p{margin:0;color:var(--muted);font-size:14px}
+  .stars{color:#f59e0b;letter-spacing:2px}
+  footer{padding:40px 0 60px;color:var(--muted);font-size:13px;text-align:center}
+  @media(max-width:720px){.hero{grid-template-columns:1fr}.plate{aspect-ratio:16/10}.grid{grid-template-columns:1fr}.row{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="logo">Bait <span>Al Mandi</span></div>
+    <a class="cta" href="https://wa.me/96890000000">WhatsApp us</a>
+  </header>
+
+  <div class="hero">
+    <div>
+      <h1>Real Omani mandi, slow-cooked every day.</h1>
+      <p>Family recipes, fresh bread, and generous platters. Dine in, take away, or order on WhatsApp — we reply in minutes.</p>
+      <div class="btns">
+        <a class="cta" href="https://wa.me/96890000000">Order on WhatsApp</a>
+        <a class="btn2" href="#menu">See the menu</a>
+      </div>
+    </div>
+    <div class="plate">Lamb mandi<small>Signature dish · OMR 3.5</small></div>
+  </div>
+</div>
+
+<section id="menu"><div class="wrap">
+  <h2>Favourites</h2>
+  <div class="grid">
+    <div class="card"><h3>Lamb Mandi</h3><p>Slow-cooked, smoky, served with fragrant rice. OMR 3.5</p></div>
+    <div class="card"><h3>Chicken Mandi</h3><p>Tender and juicy, with fresh salad and sauce. OMR 2.2</p></div>
+    <div class="card"><h3>Shuwa Platter</h3><p>Traditional slow-roasted beef, enough for two. OMR 6.0</p></div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <h2>Visit us</h2>
+  <div class="row">
+    <div class="info"><b>Open daily</b><p>11:00 — 23:00 · Friday from 13:00</p></div>
+    <div class="info"><b>Find us</b><p>Al Khuwair, Muscat · 2 minutes from the main road</p></div>
+    <div class="info"><b>Call or WhatsApp</b><p>+968 9000 0000 · fast replies</p></div>
+    <div class="info"><b>Rated by customers</b><p><span class="stars">★★★★★</span><br>4.8 from 320+ reviews</p></div>
+  </div>
+</div></section>
+
+<footer>Demo site by [Your Studio] — not a real business. Built in 48 hours.</footer>
+</body>
+</html>
